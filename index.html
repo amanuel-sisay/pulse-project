@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frontend Practice | Pulse Project</title>
+           <!-- LINK CSS FILE -->
+    <link rel="stylesheet" href="style.css">
+</head> 
+
+<body>
+
+    <!--NAVIGATION Part-->
+ 
+  <nav>
+
+    <div class="FP">
+      <a href="https://www.frontendpractice.com/">
+        Frontend Practice
+      </a>
+    </div>
+
+  <!-- HAMBURGER -->
+ <div class="threebar" id="threebar" onclick="toggleMenu()">
+  ☰
+</div>
+  <!-- MENU -->
+  <div class="HPF" id="menu">
+  <a href="home.html">Home</a>
+
+<a href="projects.html">Projects</a>
+
+<a href="faq.html">FAQ</a>
+  </div>
+
+
+  </nav>
+
+  <!-- HERO SECTION -->
+ 
+<div class="wrapper">
+  
+  <section class="FR">
+
+<h1 style="font-family: serif;">Pulse</h1>
+
+<p style="font-weight: bold; font-family: serif; font-size: 30px;">Pricing page</p>
+
+     
+<div class="resources">
+
+  <a href="https://pulseapp.com/pricing" style="font-weight: bold; text-decoration: underline;">
+    <img src="image/browser.webp" alt="Live" width="5%">
+    View Live
+  </a>
+
+  <a href="https://www.pexels.com/" style="font-weight: bold; text-decoration: underline;">
+    <img src="image/camera.webp" alt="Photos">
+    Free Photo Assets
+  </a>
+
+  <a href="https://boxicons.com/" style="font-weight: bold; text-decoration: underline;">
+    <img src="image/yellowstar.webp" alt="Icons">
+    Open Source Icons
+  </a>
+
+</div>
+
+  </section>
+
+  <section class="boxes">
+
+    <div class="box">
+  <h3>Recreate this to learn:</h3>
+
+  <ul style="list-style-type: circle; color: black;">
+    <li>Pricing layout</li>
+    <li>Hover effects</li>
+    <li>Multi-column footer</li>
+    <li>and more!</li>
+  </ul>
+</div>
+
+<div class="box">
+  <h3>Color Palette:</h3>
+
+  <ul class="color-list" >
+
+  <li  style="color: black;"><span class="color c1"></span >#00ad6a</li>
+
+  <li  style="color: black;"><span class="color c2"></span>#1fe374</li>
+
+  <li  style="color: black;"><span class="color c3"></span>#d6dae5</li>
+
+  <li  style="color: black;"><span class="color c4"></span>#eafaf1</li>
+
+  <li  style="color: black;"><span class="color c5"></span>#080c16</li>
+
+  <li  style="color: black;"><span class="color c6"></span>#fcfcfc</li>
+
+</ul>
+</div>
+
+<div class="box">
+  <h3>Resources:</h3>
+
+  <ul style="list-style-type: none; font-weight: bold;">
+    <li><a href="https://css-tricks.com/snippets/css/a-guide-to-flexbox/" target="_blank" style=" text-decoration: underline;">A Complete Guide to Flexbox</a></li>
+    <li><a href="https://webdesign.tutsplus.com/how-to-build-a-responsive-multi-level-sticky-footer-with-flexbox--cms-33341t" target="_blank"  style=" text-decoration: underline;">Multi-Level Sticky Footer</a></li>
+    <li><a href="https://www.w3schools.com/howto/howto_css_transition_hover.asp" target="_blank"  style=" text-decoration: underline;">Transitions on Hover</a></li>
+  </ul>
+</div>
+
+  </section>
+  <section>
+   <div class="boxes">
+
+  <div class="box box1"   style="padding: 30px;
+  margin: 30px;">
+    <h2 style="color:white;"> Up for a challenge? </h2>
+   <p>  
+    Make sure the page is mobile-friendly. Include the hamburger menu.</p>
+  </div>
+
+  <div class="box box2"   style="padding: 30px;
+  margin: 30px;">
+    <h2 >Too easy? </h2>
+    <p>  Create the "Contact Us" pop-up and form.</p>
+  </div>
+
+  <div class="box box3"   style="padding: 30px;
+  margin: 30px;">
+    <h2 style="color:black;">Too hard?  </h2>
+    <P style="color: black;">
+    That's ok! View other projects.</P>
+  </div>
+
+</div>
+  </section>
+
+
+  
+  <section class="boxes">
+    <div><h1>Reference image<img src="image/reference.png" width="95%" ></h1></div>
+  </section>
+
+</div>
+
+<script>
+function toggleMenu() {
+
+  const menu = document.getElementById("menu");
+
+  const threebar = document.getElementById("threebar");
+
+  menu.classList.toggle("show");
+
+  if (menu.classList.contains("show")) {
+
+    threebar.innerHTML = "✕";
+
+  } else {
+
+    threebar.innerHTML = "☰";
+
+  }
+
+}
+</script>
+
+  <div class="bottom">
+
+    <p style="color: white;">Frontend Practice - © 2026</p>
+  </div>
+ 
+
+  </div>
+
+   <div class="bottom2">
+    <div class="links">
+      <a href="home.html" style="color: white;">Home</a>
+      <a href="projects.html" style="color: white;">Projects</a>
+      <a href="faq.html" style="color: white;">FAQ</a>
+    </div>
+    </div>
+</body>
+
+</html>

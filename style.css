@@ -1,0 +1,288 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+h1 { color: black;
+text-align: center;
+}
+h3 {color: black;
+text-align: center;
+}
+/* LINKS */
+a {
+  color: black;
+  text-decoration: none;
+}
+/* NAVBAR */
+
+nav { 
+    display: flex;
+    color:black;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: bold;
+    padding: 20px 250px;
+    margin: 0px;
+    border-bottom: 2px solid black;
+}
+.nav a::after {
+  background-color: black;
+  text-decoration: underline;
+  
+}
+
+.nav a:hover::after {
+  text-decoration: underline;
+}
+/* Front page */
+.wrapper {
+  width: 1200px;
+
+  margin: auto;
+
+  border-left: 2px solid black;
+
+  border-right: 2px solid black;
+}
+
+.FP { 
+    font-family: serif;
+    font-size: 32px;
+    font-weight: bold;
+}
+/*home project faq*/
+.HPF { 
+    display: flex;
+    font-size: 20px;
+    gap: 20px;
+}
+
+.HPF a:hover {
+  text-decoration: underline;
+}
+
+/* HERO */
+.FR {
+  text-align: center;
+  padding: 60px 20px;
+  border-bottom: 2px solid black;
+}
+
+.FR h1 {
+  font-size: 100px;
+  margin: 0;
+}
+
+/* BOX SECTION */
+.boxes {
+  display: flex;
+  gap: 0;
+  border-bottom: 2px solid black;
+}
+
+.box {
+  flex: 1;
+  padding: 30px;
+  border-right: 2px solid black;
+}
+
+/* remove last border */
+.box:last-child {
+  border-right: none;
+}
+
+/* HAMBURGER */
+
+.threebar {
+
+  display: none;
+
+  font-size: 35px;
+
+  cursor: pointer;
+
+  z-index: 1000;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+  nav {
+
+    padding: 20px;
+  }
+
+  .wrapper {
+
+    width: 100%;
+  }
+
+  .threebar {
+
+    display: block;
+  }
+
+  .HPF {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 20px;
+
+    position: fixed;
+
+    top: 0;
+
+    right: -100%;
+
+    width: 25%;
+
+    height: 100vh;
+
+    background-color: white;
+
+    border-left: 2px solid black;
+
+    padding-top: 100px;
+
+    padding-left: 20px;
+
+    transition: 0.4s;
+  }
+
+  .HPF.show {
+
+    right: 0;
+  }
+
+}
+.resources {
+  display: flex;
+  justify-content: center;
+  gap: 30px; /* space between links */
+}
+
+.resources a {
+  display: flex;
+  align-items: center;
+  gap: 8px; /* space between image and text */
+  text-decoration: none;
+  color: black;
+}
+
+.resources img {
+  width: 20px;
+  height: 20px;
+}
+
+.color-list {
+  list-style: none;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  padding: 0;
+}
+
+.color-list li {
+  display: flex;
+  align-items: center;
+  font-family: sans-serif;
+}
+
+.color {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  margin-right: 8px;
+  border: 1px solid #ccc;
+  flex-shrink: 0; /* prevents shrinking */
+}
+
+/* Colors */
+.c1 { background-color: #00ad6a; }
+.c2 { background-color: #1fe374; }
+.c3 { background-color: #d6dae5; }
+.c4 { background-color: #eafaf1; }
+.c5 { background-color: #080c16; }
+.c6 { background-color: #fcfcfc; }
+
+.boxes {
+  display: flex;
+  gap: 20px; /* space between boxes */
+}
+
+.box {
+  flex: 1;
+
+  color: white;
+}
+
+/* different colors */
+.box1 {
+  background-color: #080c16;
+}
+
+.box2 {
+  background-color: #999;
+  color: black;
+}
+
+.box3 {
+  background-color: #fcfcfc;
+}
+
+.boxes img {
+  border-radius: 15px;
+}
+
+.bottom a {
+   /* light background */
+  padding: 10px 15px;
+  border-radius: 8px;
+  display: inline-block;
+  text-decoration: none;
+  color: white;
+}
+
+.bottom {
+  display: flex;
+  justify-content: space-evenly; /* equal spacing across full width */
+  align-items: center;
+  background-color: #000;
+  width: 100%;
+  padding: 10px 0;
+}
+.bottom2 {
+  display: flex;
+  justify-content: space-evenly; /* equal spacing across full width */
+  align-items: center;
+  background-color: #000;
+  width: 100%;
+  padding: 10px 0;
+  color: white;
+}
+.links {
+  display: flex;
+  justify-content: space-evenly;
+  justify-content: center;
+  font-size: 20px;
+  font-weight: bold;
+  padding: 15px;
+  gap: 300px;
+}
+
+@media (max-width: 768px) {
+
+  .boxes {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .box {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+}
